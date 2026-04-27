@@ -136,7 +136,12 @@ export function Contact() {
               once: true
             }}>
 
-            <form className="bg-white shadow-lg p-8 md:p-10 rounded-2xl border border-black/10 h-full flex flex-col justify-between">
+            <form 
+              action="https://formsubmit.co/info@vistatravelsandtours.com" 
+              method="POST"
+              className="bg-white shadow-lg p-8 md:p-10 rounded-2xl border border-black/10 h-full flex flex-col justify-between"
+            >
+              <input type="hidden" name="_subject" value="New Contact Message!" />
               <div>
                 <h3 className="text-2xl font-playfair font-semibold text-navy-900 mb-8">
                   Send a Message
@@ -147,15 +152,15 @@ export function Contact() {
                     <label
                       htmlFor="name"
                       className="block text-sm font-medium text-gray-600 mb-2">
-
                       Full Name
                     </label>
                     <input
                       type="text"
                       id="name"
+                      name="Name"
+                      required
                       className="w-full bg-white border border-black/10 rounded-xl px-4 py-3 text-navy-900 placeholder-gray-400 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-all"
                       placeholder="John Doe" />
-
                   </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -163,29 +168,29 @@ export function Contact() {
                       <label
                         htmlFor="email"
                         className="block text-sm font-medium text-gray-600 mb-2">
-
                         Email Address
                       </label>
                       <input
                         type="email"
                         id="email"
+                        name="Email"
+                        required
                         className="w-full bg-white border border-black/10 rounded-xl px-4 py-3 text-navy-900 placeholder-gray-400 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-all"
                         placeholder="john@example.com" />
-
                     </div>
                     <div>
                       <label
                         htmlFor="phone"
                         className="block text-sm font-medium text-gray-600 mb-2">
-
                         Phone Number
                       </label>
                       <input
                         type="tel"
                         id="phone"
+                        name="Phone"
+                        required
                         className="w-full bg-white border border-black/10 rounded-xl px-4 py-3 text-navy-900 placeholder-gray-400 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-all"
                         placeholder="+1 234 567 890" />
-
                     </div>
                   </div>
 
@@ -193,11 +198,12 @@ export function Contact() {
                     <label
                       htmlFor="message"
                       className="block text-sm font-medium text-gray-600 mb-2">
-
                       Your Message
                     </label>
                     <textarea
                       id="message"
+                      name="Message"
+                      required
                       rows={4}
                       className="w-full bg-white border border-black/10 rounded-xl px-4 py-3 text-navy-900 placeholder-gray-400 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-all resize-none"
                       placeholder="Tell us about your dream trip...">
@@ -207,9 +213,8 @@ export function Contact() {
               </div>
 
               <button
-                type="button"
-                className="mt-8 w-full py-4 bg-black hover:bg-gray-800 text-white font-semibold rounded-xl transition-all duration-300 flex items-center justify-center gap-2 hover:shadow-lg">
-
+                type="submit"
+                className="mt-8 w-full py-4 bg-gradient-to-r from-brand-400 to-brand-500 hover:bg-brand-600 text-white font-semibold rounded-xl transition-all duration-300 flex items-center justify-center gap-2 hover:shadow-lg">
                 <span>Send Message</span>
                 <Send size={18} />
               </button>

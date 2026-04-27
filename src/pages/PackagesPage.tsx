@@ -24,25 +24,17 @@ export function PackagesPage() {
     const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
         const formData = new FormData(e.currentTarget);
-        formData.append("access_key", "YOUR_ACCESS_KEY_HERE");
-        formData.append("subject", `New Booking Request: ${selectedPackage}`);
+        formData.append("_subject", `New Booking Request: ${selectedPackage}`);
 
-        // Simulate API call for the web3forms integration when testing locally without key
-        if (formData.get("access_key") === "YOUR_ACCESS_KEY_HERE") {
-            console.log("Form Submitted! To receive emails, replace YOUR_ACCESS_KEY_HERE with a real Web3Forms key.");
-            setIsSubmitSuccess(true);
-            setTimeout(() => {
-                setIsSubmitSuccess(false);
-                setSelectedPackage(null);
-            }, 4000);
-            return;
-        }
-
-        // Actual submission logic
+        // Actual submission logic via FormSubmit.co
         try {
-            await fetch("https://api.web3forms.com/submit", {
+            await fetch("https://formsubmit.co/ajax/info@vistatravelsandtours.com", {
                 method: "POST",
-                body: formData
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify(Object.fromEntries(formData))
             });
             setIsSubmitSuccess(true);
             setTimeout(() => {
