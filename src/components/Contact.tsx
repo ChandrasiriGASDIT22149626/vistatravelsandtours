@@ -84,10 +84,10 @@ export function Contact() {
                   <div>
                     <p className="text-sm text-gray-600 mb-1">Email Us</p>
                     <a
-                      href="mailto:info@vistatravelsandtours.com"
+                      href="mailto:hello@vistasrilanka.com"
                       className="text-navy-900 hover:text-transparent hover:bg-clip-text hover:bg-gradient-to-r hover:from-brand-400 hover:to-brand-500 transition-colors">
 
-                      info@vistatravelsandtours.com
+                      hello@vistasrilanka.com
                     </a>
                   </div>
                 </div>
@@ -98,7 +98,7 @@ export function Contact() {
                   </div>
                   <div>
                     <p className="text-sm text-gray-600 mb-1">Location</p>
-                    <p className="text-navy-900">Sri Lanka</p>
+                    <p className="text-navy-900">No. 121, St. Joseph Street, Negombo, Sri Lanka</p>
                   </div>
                 </div>
               </div>
@@ -137,7 +137,7 @@ export function Contact() {
             }}>
 
             <form 
-              action="https://formsubmit.co/info@vistatravelsandtours.com" 
+              action="https://formsubmit.co/hello@vistasrilanka.com" 
               method="POST"
               className="bg-white shadow-lg p-8 md:p-10 rounded-2xl border border-black/10 h-full flex flex-col justify-between"
             >

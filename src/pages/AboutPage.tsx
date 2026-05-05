@@ -77,6 +77,26 @@ export function AboutPage() {
                     </motion.div>
                 </div>
 
+                {/* Certifications Section */}
+                <div className="mb-24 flex flex-col items-center">
+                    <div className="text-center mb-10">
+                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-brand-500 font-medium tracking-[0.2em] uppercase text-sm block mb-4">Official Accreditation</span>
+                        <h2 className="text-3xl md:text-4xl font-playfair font-bold text-navy-900 mb-6">Sri Lanka Tourist Board Certified</h2>
+                        <p className="text-gray-600 max-w-2xl mx-auto mb-10">
+                            We are proud to be fully recognized and certified by the Sri Lanka Tourism Development Authority, ensuring the highest standards of quality, safety, and reliability for your journeys.
+                        </p>
+                    </div>
+                    <motion.div
+                        initial={{ opacity: 0, y: 30 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 0.8 }}
+                        className="rounded-2xl overflow-hidden shadow-2xl border border-black/5 max-w-3xl mx-auto bg-white p-4"
+                    >
+                        <img src="images/about/board.jpeg" alt="Sri Lanka Tourist Board Certificate" className="w-full h-auto object-contain rounded-xl" />
+                    </motion.div>
+                </div>
+
                 {/* Core Values */}
                 <div className="mb-24">
                     <div className="text-center mb-16">

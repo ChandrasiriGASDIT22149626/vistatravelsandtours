@@ -1,5 +1,5 @@
 import React from 'react';
-import { Facebook, Instagram, MessageCircle } from 'lucide-react';
+import { Facebook, Instagram } from 'lucide-react';
 export function Footer() {
   return (
     <footer className="bg-navy-900 pt-20 pb-10 border-t border-white/10 relative overflow-hidden">
@@ -19,22 +19,30 @@ export function Footer() {
             </p>
             <div className="flex gap-4">
               <a
-                href="#"
+                href="https://www.facebook.com/share/17TzRmWSbm/?mibextid=wwXIfr"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-gradient-to-r from-brand-400 to-brand-500 hover:text-navy-900 transition-all">
                 
                 <Facebook size={18} />
               </a>
               <a
-                href="#"
+                href="https://www.instagram.com/travels.vista?igsh=MWVhdHNjNXpnYTFjcw=="
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-gradient-to-r from-brand-400 to-brand-500 hover:text-navy-900 transition-all">
                 
                 <Instagram size={18} />
               </a>
               <a
-                href="#"
+                href="https://www.tiktok.com/@vista2182?_r=1&_t=ZS-966cvxKpYjV"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-gradient-to-r from-brand-400 to-brand-500 hover:text-navy-900 transition-all">
                 
-                <MessageCircle size={18} />
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" className="lucide">
+                  <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+                </svg>
               </a>
             </div>
           </div>
@@ -99,6 +107,11 @@ export function Footer() {
             </h4>
             <ul className="space-y-4 text-sm text-gray-400">
               <li>
+                <span className="block text-white mb-1">Address:</span>
+                No. 121, St. Joseph Street,<br />
+                Negombo, Sri Lanka
+              </li>
+              <li>
                 <span className="block text-white mb-1">Phone:</span>
                 +94 767 984 999 <br />
                 +94 716 500 200 <br />
@@ -107,10 +120,10 @@ export function Footer() {
               <li>
                 <span className="block text-white mb-1">Email:</span>
                 <a
-                  href="mailto:info@vistatravelsandtours.com"
+                  href="mailto:hello@vistasrilanka.com"
                   className="hover:text-brand-400 transition-colors">
                   
-                  info@vistatravelsandtours.com
+                  hello@vistasrilanka.com
                 </a>
               </li>
             </ul>

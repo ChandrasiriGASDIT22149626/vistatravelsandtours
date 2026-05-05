@@ -11,6 +11,7 @@ import { FeedbackPage } from './pages/FeedbackPage';
 import { GalleryPage } from './pages/GalleryPage';
 import { Footer } from './components/Footer';
 import { FloatingElements } from './components/FloatingElements';
+import { QuotePage } from './pages/QuotePage';
 
 export function App() {
   const [isLoading, setIsLoading] = useState(true);
@@ -50,6 +51,7 @@ export function App() {
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/feedback" element={<FeedbackPage />} />
           <Route path="/gallery" element={<GalleryPage />} />
+          <Route path="/quote/:id" element={<QuotePage />} />
         </Routes>
         <Footer />
         <FloatingElements />
