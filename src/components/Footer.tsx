@@ -113,7 +113,7 @@ export function Footer() {
               </li>
               <li>
                 <span className="block text-white mb-1">Phone:</span>
-                +94 767 984 999 <br />
+                +94 759 300 600<br />
                 +94 716 500 200 <br />
                 0312 121 466
               </li>
