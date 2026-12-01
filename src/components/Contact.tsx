@@ -71,7 +71,7 @@ export function Contact() {
                   </div>
                   <div>
                     <p className="text-sm text-gray-600 mb-1">Call Us</p>
-                    <p className="text-navy-900">+94 767 984 999</p>
+                    <p className="text-navy-900">+94 759 300 600</p>
                     <p className="text-navy-900">+94 716 500 200</p>
                     <p className="text-navy-900">0312 121 466</p>
                   </div>
